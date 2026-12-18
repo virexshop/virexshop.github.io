@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Virex Shop – Catalogo</title>
+<meta name="claude:search" content="Catalogo gotico di Virex Shop, tutto in bianco e nero. Griglia di prodotti con foto e prezzo; ogni pagina prodotto ha un pulsante per acquistare tramite messaggio su Instagram.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=UnifrakturCook:wght@700&display=swap">
+<style>
+:root{color-scheme:dark;--text:#fff;--muted:#cfcfcf;--line:#3a3a3a;box-sizing:border-box}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;background:radial-gradient(ellipse at top,#1c1c1c 0,#000 55%) fixed;color:var(--text);font-family:"Cinzel",Georgia,"Times New Roman",serif;font-weight:700;min-height:100vh;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+header{padding:28px 16px 6px;text-align:center}
+header h1{margin:0;font-family:"UnifrakturCook","Old English Text MT",Georgia,serif;font-size:2.6rem;text-shadow:0 0 18px #fff}
+header p{margin:6px 0 0;color:var(--muted);font-size:.8rem;letter-spacing:.25em;text-transform:uppercase}
+.orn{text-align:center;letter-spacing:.6em;margin:10px 0 16px}
+main{max-width:960px;margin:0 auto;padding:0 16px 48px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+.card{background:#0b0b0b;border:1px solid var(--line);text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:#fff;box-shadow:0 0 20px rgba(255,255,255,.3)}
+.ph{width:100%;aspect-ratio:1/1;background:radial-gradient(circle at 50% 40%,#2a2a2a,#050505);display:flex;align-items:center;justify-content:center;font-size:5rem;color:#fff}
+.ph::after{content:"✠"}
+img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.t{padding:10px 12px;text-align:center;border-top:1px solid var(--line)}
+.t b{display:block;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase}
+.t span{font-size:.95rem}
+.prod{display:none;position:fixed;inset:0;z-index:10;overflow-y:auto;background:#000;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px 40px}
+input[name=v]{display:none}
+label{cursor:pointer;-webkit-tap-highlight-color:transparent}
+#p1:checked~#prodotto-1{display:block}
+.in{max-width:560px;margin:0 auto}
+.back{display:inline-block;margin:6px 0 14px;color:var(--muted);text-decoration:none;font-size:.85rem;letter-spacing:.1em}
+.in .ph{border:1px solid #fff}
+.in h2{margin:18px 0 4px;font-size:1.5rem;letter-spacing:.1em;text-transform:uppercase;text-align:center}
+.price{font-size:1.4rem;text-align:center}
+.desc{color:var(--muted);line-height:1.6;text-align:center}
+.buy{display:block;text-align:center;background:#fff;color:#000;text-decoration:none;letter-spacing:.15em;text-transform:uppercase;padding:15px;margin:16px 0;box-shadow:0 0 18px rgba(255,255,255,.25)}
+.buy.alt{background:#000;color:#fff;border:1px solid #fff;margin-top:-6px;box-shadow:none;font-size:.8rem}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}
+.gal .ph{font-size:3rem;border:1px solid #3a3a3a}
+.one{max-width:260px;margin:0 auto}
+.note{font-size:.75rem;color:var(--muted);text-align:center}
+footer{text-align:center;color:var(--muted);font-size:.75rem;padding-bottom:24px;letter-spacing:.2em}
+</style>
+</head>
+<body>
+<input type="radio" name="v" id="p0" checked><input type="radio" name="v" id="p1">
+<header><h1>Virex Shop</h1><p>Per acquistare scrivici su Instagram</p></header>
+<div class="orn">✠ ✠ ✠</div>
+<main>
+<div class="grid one">
+<!-- SCHEDA IN VETRINA: al tocco apre la galleria. Sostituisci il quadrato con <img src="foto1.jpg" alt="Nome"> -->
+<label class="card" for="p1"><div class="ph"></div><div class="t"><b>Prodotto</b><span>€115,00</span></div></label>
+</div>
+</main>
+<section class="prod" id="prodotto-1"><div class="in"><label class="back" for="p0">← TORNA AL CATALOGO</label><h2>Prodotto</h2><div class="price">€115,00</div><a class="buy" href="https://www.instagram.com/_virex.shop/" target="_blank" rel="noopener">Acquista su Instagram</a><a class="buy alt" href="instagram://user?username=_virex.shop">Apri direttamente l'app Instagram</a>
+<!-- GALLERIA: 19 spazi. Per ogni foto sostituisci <div class="ph"></div> con <img src="fotoN.jpg" alt=""> -->
+<div class="gal">
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+<div class="ph"></div>
+</div>
+<p class="desc">Descrizione: materiali, misure, colori disponibili.</p><p class="note">Si aprirà il profilo Instagram @_virex.shop. Scrivici in DM per ordinare.</p></div></section>
+<footer>† @_virex.shop †</footer>
+</body>
+</html>
